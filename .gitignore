@@ -1,0 +1,10 @@
+Makefile.coq
+Makefile.coq.conf
+*.vo
+*.vok
+*.vos
+*.glob
+*.aux
+.lia.cache
+.nia.cache
+.Makefile.coq.d
